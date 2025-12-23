@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* DEFAULT (LIGHT MODE) - "Crystal Premium" Theme */
+    /* Background: Ultra-clean Slate-50 for focus */
+    --color-void: #f8fafc;
+    /* Slate-50 */
+    --color-surface: #ffffff;
+    /* Pure White */
+
+    /* Text: Slate-900 for sharpest readability */
+    --color-text: #0f172a;
+    /* Slate-900 */
+    --color-text-muted: #64748b;
+    /* Slate-500 (Professional Neutral) */
+
+    /* Brand Colors (Refined for Light Mode) */
+    --color-primary: #4f46e5;
+    /* Indigo-600 */
+    --color-secondary: #0ea5e9;
+    /* Sky-500 */
+    --color-accent: #f43f5e;
+    /* Rose-500 */
+
+    /* Glass Effects - "Milky Glass" */
+    --glass-border: rgba(255, 255, 255, 0.6);
+    /* Subtle White Highlight */
+    --glass-surface: rgba(255, 255, 255, 0.75);
+    /* Frosted/Milky Opacity */
+  }
+
+  /* DARK MODE - "Void" (Original) */
+  .dark {
+    --color-void: #050510;
+    --color-surface: #0f1020;
+    --color-text: #ffffff;
+    --color-text-muted: #9ca3af;
+    /* Gray-400 */
+
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-surface: rgba(15, 16, 32, 0.7);
+  }
+
+  body {
+    background-color: var(--color-void);
+    color: var(--color-text);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+.glass-panel {
+  background: var(--glass-surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.1);
+}
+
+.neon-text {
+  text-shadow: 0 0 10px var(--color-primary), 0 0 20px var(--color-primary);
+}
+
+.neon-border {
+  box-shadow: 0 0 10px var(--color-secondary), inset 0 0 10px var(--color-secondary);
+}
+
+/* Animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(5, 5, 16, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(112, 0, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(112, 0, 255, 0.6);
+}
+
+/* Glassmorphism Utilities */
+.glass-hover:hover {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(112, 0, 255, 0.3);
+  border-color: rgba(112, 0, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* 3D Utilities for Flashcards */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

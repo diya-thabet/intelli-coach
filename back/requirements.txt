@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+requests
+pydantic
+pydantic-settings
+python-multipart
+# For the future if we need local vector store
+# chromadb 
+# For testing
+pytest
+httpx
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+
+
+transformers
+torch
+accelerate

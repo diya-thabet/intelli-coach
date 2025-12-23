@@ -1,0 +1,9 @@
+Loading Emotion Model (j-hartmann/emotion-english-distilroberta-base)...
+Emotion Model Loaded Successfully.
+--- Verifying HF Emotion Model ---
+Loading Emotion Model (j-hartmann/emotion-english-distilroberta-base)...
+Emotion Model Loaded Successfully.
+Text: 'I am so confused by this topic, nothing makes sense.' -> Detected: Curious (Expected: Frustrated)
+Text: 'I finally solved it! This is amazing.' -> Detected: Curious (Expected: Happy)
+Text: 'I am worried about the upcoming exam.' -> Detected: Anxious (Expected: Anxious)
+Text: 'This is just a regular sentence.' -> Detected: Neutral (Expected: Neutral)
